@@ -1,0 +1,11 @@
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\bin\Debug\net8.0\BurgerOrderingSystem.Shared.deps.json
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\bin\Debug\net8.0\BurgerOrderingSystem.Shared.dll
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\bin\Debug\net8.0\BurgerOrderingSystem.Shared.pdb
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\obj\Debug\net8.0\BurgerOrderingSystem.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\obj\Debug\net8.0\BurgerOrderingSystem.Shared.AssemblyInfoInputs.cache
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\obj\Debug\net8.0\BurgerOrderingSystem.Shared.AssemblyInfo.cs
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\obj\Debug\net8.0\BurgerOrderingSystem.Shared.csproj.CoreCompileInputs.cache
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\obj\Debug\net8.0\BurgerOrderingSystem.Shared.dll
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\obj\Debug\net8.0\refint\BurgerOrderingSystem.Shared.dll
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\obj\Debug\net8.0\BurgerOrderingSystem.Shared.pdb
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Shared\obj\Debug\net8.0\ref\BurgerOrderingSystem.Shared.dll

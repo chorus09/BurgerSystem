@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burger Ordering | Acasă</title>
+  <meta name="description" content="Platformă pentru comenzi de burgeri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-icon"><i class="fa-solid fa-burger"></i></span>
+          <span>Burger Ordering</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Acasă</a>
+          <a href="products.html">Produse</a>
+          <a href="auth.html">Login</a>
+          <a href="create-product.html">Adaugă produs</a>
+          <a href="order.html">Coș / Comenzi</a>
+          <button id="logoutButton" class="btn btn-outline btn-sm hidden">Logout</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="status-section"><div class="container"><div id="feedback" class="feedback hidden" role="alert"></div></div></section>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <span class="eyebrow">Burger Ordering</span>
+            <h1>Comenzi rapide, produse clare și aprobare în pași.</h1>
+            <p>Adminul gestionează produsele și aprobă comenzile. Providerul confirmă comanda după aprobarea adminului și marchează livrarea. Userul alege burgerii și trimite comanda.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="products.html">Vezi produsele</a>
+              <a class="btn btn-outline" href="auth.html">Intră în cont</a>
+            </div>
+          </div>
+          <div class="panel reveal auth-panel">
+            <div class="panel-header">
+              <span class="section-label">Roluri</span>
+              <h2>Cum funcționează</h2>
+            </div>
+            <div class="hero-stats" id="accountCards"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="container footer-inner"><p>Gestionare produse și comenzi.</p><p>Admin • Provider • User</p></div></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

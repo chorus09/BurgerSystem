@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burger Ordering | Coș și comenzi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app-shell">
+<header class="navbar"><div class="container navbar-inner"><a href="index.html" class="brand"><span class="brand-icon"><i class="fa-solid fa-burger"></i></span><span>Burger Ordering</span></a><button class="nav-toggle" id="navToggle"><i class="fa-solid fa-bars"></i></button><nav class="nav-links" id="navLinks"><a href="index.html">Acasă</a><a href="products.html">Produse</a><a href="auth.html">Login</a><a href="create-product.html">Adaugă produs</a><a href="order.html">Coș / Comenzi</a><button id="logoutButton" class="btn btn-outline btn-sm hidden">Logout</button></nav></div></header>
+<main>
+<section class="status-section"><div class="container"><div id="feedback" class="feedback hidden" role="alert"></div></div></section>
+<section class="section"><div class="container order-layout"><div class="panel reveal orders-panel"><div class="panel-header"><span class="section-label">Coș</span><h2>Produse selectate</h2><p>Userul plasează comanda din produsele din coș.</p></div><div id="cartItems" class="cart-list empty-state"><i class="fa-solid fa-cart-shopping"></i><p>Coșul este gol.</p></div></div>
+<aside class="panel summary-panel reveal orders-panel"><div class="panel-header"><span class="section-label">Comenzi</span><h2>Rezumat</h2></div><div class="summary-row"><span>Produse</span><strong id="summaryItemsCount">0</strong></div><div class="summary-row"><span>Total</span><strong id="summaryTotal">$0.00</strong></div><button id="placeOrderButton" class="btn btn-primary full-width">Plasează comanda</button><p class="summary-note">Adminul aprobă primul, apoi providerul confirmă și livrează.</p><div class="toolbar filter-toolbar top-gap compact-toolbar"><input type="text" id="orderSearchInput" class="input-like" placeholder="Caută după ID sau email" /><select id="orderStatusFilter" class="input-like"><option value="all">Toate statusurile</option><option value="pending">În așteptare</option><option value="approved_admin">Aprobată de admin</option><option value="approved_provider">Aprobată de provider</option><option value="delivered">Livrată</option></select></div><div id="orderHistory"></div><div id="orderPagination" class="pagination-bar"></div></aside></div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><p>Adminul aprobă comanda.</p><p>Providerul aprobă și livrează.</p></div></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burger Ordering | Produse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app-shell">
+<header class="navbar"><div class="container navbar-inner"><a href="index.html" class="brand"><span class="brand-icon"><i class="fa-solid fa-burger"></i></span><span>Burger Ordering</span></a><button class="nav-toggle" id="navToggle"><i class="fa-solid fa-bars"></i></button><nav class="nav-links" id="navLinks"><a href="index.html">Acasă</a><a href="products.html">Produse</a><a href="auth.html">Login</a><a href="create-product.html">Adaugă produs</a><a href="order.html">Coș / Comenzi</a><button id="logoutButton" class="btn btn-outline btn-sm hidden">Logout</button></nav></div></header>
+<main>
+<section class="status-section"><div class="container"><div id="feedback" class="feedback hidden" role="alert"></div></div></section>
+<section class="section section-light"><div class="container">
+<div class="panel reveal catalog-panel"><div class="panel-header two-column-header"><div><span class="section-label">Catalog</span><h2>Produse</h2><p>Filtrează, caută și adaugă în coș.</p></div><div class="auth-indicator" id="authIndicator"></div></div>
+<div class="toolbar filter-toolbar"><input id="productSearchInput" class="input-like" placeholder="Caută burger" /><select id="categoryFilter" class="input-like"><option value="all">Toate categoriile</option></select><select id="availabilityFilter" class="input-like"><option value="all">Toate</option><option value="available">Disponibile</option><option value="unavailable">Indisponibile</option></select><select id="sortFilter" class="input-like"><option value="newest">Cele mai noi</option><option value="price_asc">Preț crescător</option><option value="price_desc">Preț descrescător</option><option value="name_asc">Nume A-Z</option><option value="name_desc">Nume Z-A</option></select></div>
+<div class="toolbar compact-toolbar"><span class="badge" id="productCountBadge">0 produse</span></div>
+<div id="productsGrid" class="cards-grid"></div>
+<div id="productPagination" class="pagination-bar"></div>
+</div></div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><p>Produse disponibile pentru comandă.</p><p>Coș salvat în browser</p></div></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

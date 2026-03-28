@@ -1,0 +1,17 @@
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\bin\Debug\net8.0\BurgerOrderingSystem.Application.deps.json
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\bin\Debug\net8.0\BurgerOrderingSystem.Application.dll
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\bin\Debug\net8.0\BurgerOrderingSystem.Application.pdb
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\bin\Debug\net8.0\BurgerOrderingSystem.Domain.dll
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\bin\Debug\net8.0\BurgerOrderingSystem.Shared.dll
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\bin\Debug\net8.0\BurgerOrderingSystem.Domain.pdb
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\bin\Debug\net8.0\BurgerOrderingSystem.Shared.pdb
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\BurgerOrderingSystem.Application.csproj.AssemblyReference.cache
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\BurgerOrderingSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\BurgerOrderingSystem.Application.AssemblyInfoInputs.cache
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\BurgerOrderingSystem.Application.AssemblyInfo.cs
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\BurgerOrderingSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\BurgerOr.BC419B76.Up2Date
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\BurgerOrderingSystem.Application.dll
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\refint\BurgerOrderingSystem.Application.dll
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\BurgerOrderingSystem.Application.pdb
+C:\Users\chorus\desktop\burger-system\src\BurgerOrderingSystem.Application\obj\Debug\net8.0\ref\BurgerOrderingSystem.Application.dll
